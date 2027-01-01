@@ -21,7 +21,7 @@ I design and ship production-grade backend systems, self-hosted security and vid
 | [**NetworkMonitor**](https://github.com/msolimanacc/NetworkMonitor) | Self-hosted, default-deny DNS firewall and network traffic monitor with hierarchical policy engine, Rust anti-bypass desktop agent/CLI, Flutter mobile client, and NetBird VPN integration | `.NET 11`, `PostgreSQL`, `Rust`, `Flutter`, `Docker`, `NetBird`, `Caddy` |
 | [**MS-AdBlocker**](https://github.com/msolimanacc/MS-AdBlocker) | Cross-browser Manifest V3 ad & tracker blocker (Chrome, Edge, Brave, Opera, Firefox) with Python filter-list compiler, CRX3/XPI packager, and ASP.NET Core 10 MVC download portal | `JavaScript (MV3)`, `Python`, `ASP.NET Core 10`, `Docker` |
 | [**MediatX**](https://github.com/MSDevTech/MediatX) | Enterprise-grade mediator pattern NuGet library for .NET with pipeline behaviors, async request/notification handling, and Microsoft DI integration | `C#`, `.NET 8/9`, `NuGet` |
-| [**DoodStream**](https://github.com/msolimanacc/DoodStream) | Strongly typed .NET Core C# API client library covering account analytics, uploads, remote transfers, and file/folder management | `C#`, `.NET Core` |
+| [**DoodStream**](https://github.com/msolimanacc/DoodStream) | Unified Clean Architecture multi-language SDK monorepo (9 backend SDKs + React Native/Expo) backed by a canonical OpenAPI 3.1.0 spec, shared contract test fixtures, Scalar API docs, and long-tail codegen | `OpenAPI 3.1`, `C# (.NET 10/11)`, `TypeScript`, `Python`, `Go`, `Java`, `PHP`, `Rust`, `Ruby`, `Elixir` |
 
 ### Active Private Projects
 
